@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: aliceblue;
+}
+
+#main {
+    width: 40%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+#main #inputDiv {
+    display: flex;
+}
+
+
+#main #inputDiv span {
+    background-color: rgba(115, 197, 252, 0.76);
+    padding: 15px;
+    width: 30%;
+    border-radius: 0px 10px 10px 0;
+    cursor: pointer;
+}
+
+
+#main #inputDiv input {
+    width: 70%;
+    background-color: aliceblue;
+    border: none;
+    padding: 10px;
+    border-radius: 10px 0 0 10px;
+}
+
+ul li button {
+    margin: 3px;
+    border: none;
+    background-color: transparent;
+}
+
+ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 5px 0;
+    list-style: none;
+    border-radius: 8px;
+    background-color: #f3f3f3;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    margin-bottom: 14px;
+}
+
+ul li:hover {
+    transform: translateY(-2px);
+}
+
+#updateBtn {
+    display: none;
+}
+
+#updateBtn.active {
+    display: block;
+}
+
+
+#addBtn.active {
+    display: none;
+}
+
+
+@media (max-width:700px) {
+    #main {
+        width: 80%;
+    }
+}
+
+
+
+@media (max-width:400px) {
+    #main {
+        width: 100%;
+    }
+}
